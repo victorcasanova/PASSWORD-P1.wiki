@@ -2,7 +2,7 @@
 
 This project simulates the working of a password programe. It works by 4 buttons, with an specific pattern following an order. If the user writes the pattern in a correct way a green led will turn on, otherwise It would be red.
 
-Material:
+MATERIAL LIST:
 
 - Pushbuttons (X4)
 - Resistors (x6)
@@ -10,5 +10,14 @@ Material:
 - Jumpers (x10)
 - Protoboard (x1)
 - Arduino UNOR3 (X1)
+
+ELECTRICAL SCHEMATIC CIRCUIT:
+
+
+
+
+
+
+
 
 
