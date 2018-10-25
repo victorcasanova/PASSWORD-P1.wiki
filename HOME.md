@@ -19,5 +19,7 @@ ELECTRICAL SCHEMATIC CIRCUIT:
 
 We are not conecting the last pin of the keypad, because It has an adittional colum that we are not using in our project.
 
+WORKING VIDEO:
+
 
 
