@@ -14,8 +14,7 @@ MATERIAL LIST:
 ELECTRICAL SCHEMATIC CIRCUIT:
 
 
-![](Opera Instantánea_2018-10-25_172514_www.tinkercad.com.png)
-
+![](https://github.com/victorcasanova/PASSWORD-P1/blob/master/Opera%20Instantánea_2018-10-25_172514_www.tinkercad.com.png)
 
 
 
