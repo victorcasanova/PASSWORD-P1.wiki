@@ -1,0 +1,6 @@
+- Pushbuttons (X4)
+- Resistors (x6)
+- Led's (x2)
+- Jumpers (x10)
+- Protoboard (x1)
+- Arduino UNOR3 (X1)
